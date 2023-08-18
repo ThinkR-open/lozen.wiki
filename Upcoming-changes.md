@@ -35,11 +35,11 @@ name_licence: Bob
     - [ ] github + golem + ci check/pkgdown + app sur connect
 - [ ] Un fichier de config pour les différentes variantes: gitlab/github + pkg/golem/book
 
-### ETQ leadev, j'aimerai des fonctions extra simplifiées pour commencer mes projets de package sur GitHub
+### 🟡 ETQ leadev, j'aimerai des fonctions extra simplifiées pour commencer mes projets de package sur GitHub
 
 => https://github.com/ThinkR-open/lozen/issues/64
 
-### Etape de la vignette _ab - Create a new project with GitHub)_ à réaliser
+Guide: Etape de la vignette _ab - Create a new project with GitHub)_ à réaliser
 
 **Légende**  
 🟢 - fonctionnel + automatisé  
