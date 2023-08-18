@@ -64,6 +64,8 @@ Guide: Etape de la vignette _ab - Create a new project with GitHub)_ à réalise
    - 🔴  Create weekly
       - -> ancien ou nouveau board ? (2 fonctions de lozen specifiques, fonctionnelles), a specifier dans la config
       - `system.file("doc", "ae-create-weekly-with-github-or-gitlab.Rmd", package = "lozen")` retourne `NULL`
+      - Ajouter seulement la vignette dans le dossier "dev/" à la création du projet.
+          + Note: Cette fonction de suivi de projet ira dans un nouveau package
    - Manage a calendar (pas pertinent ici)
    - 🟢 Add commit templates (message au dev à visibiliser)
    - 🟢 Add issue templates
@@ -76,7 +78,7 @@ Guide: Etape de la vignette _ab - Create a new project with GitHub)_ à réalise
    - nouvelle version seulement (graphql)
    - deux types de boards : orga ou user (ajouter un message d'erreur pertinent si node id pas trouvé)
    - 🟢   creer le board
-   - 🟠   creer les colonnes -> a faire avec graphql
+   - 🟠   creer les colonnes -> a faire avec graphql: ci issue https://github.com/ThinkR-open/lozen/issues/66
 - 🟠  Create the wiki pages -> faire le home à la main, à automatiser si possible
 -  🟠 Add some special issues in the board 
     - 🟢 ajouter les issues au repo
