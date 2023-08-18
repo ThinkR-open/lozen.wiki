@@ -41,12 +41,15 @@ name_licence: Bob
 
 ### Etape de la vignette _ab - Create a new project with GitHub)_ à réaliser
 
-🟢 - fonctionnel + automatisé
-🟣 - fonctionnel + manuel mais pas automatisable
-🟠 - fonctionnel + manuel mais automatisable
-🔴 - non fonctionnel
-🟡 - en cours
-⚪ - todo
+**Légende**  
+🟢 - fonctionnel + automatisé  
+🟣 - fonctionnel + manuel mais pas automatisable  
+🟠 - fonctionnel + manuel mais automatisable  
+🔴 - non fonctionnel  
+🟡 - en cours  
+⚪ - todo  
+
+**Etapes**  
 
 - Packages -> pas pertinent dans la vignette
 - 🟢  Define the name of the principal branch
