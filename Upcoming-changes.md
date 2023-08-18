@@ -1,0 +1,1 @@
+## All-in-one function to init a project
