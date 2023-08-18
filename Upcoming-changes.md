@@ -34,6 +34,7 @@ name_licence: Bob
     - [ ] github + golem + ci check/pkgdown
     - [ ] github + golem + ci check/pkgdown + app sur connect
 - [ ] Un fichier de config pour les différentes variantes: gitlab/github + pkg/golem/book
+- [ ] Les fichiers de config ThinkR intégrés dans Geronimo
 
 ### 🟡 ETQ leadev, j'aimerai des fonctions extra simplifiées pour commencer mes projets de package sur GitHub
 
