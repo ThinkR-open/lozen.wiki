@@ -29,7 +29,7 @@ name_licence: Bob
     - [x] gitlab + book + ci master/prod html sur pages
     - [x] gitlab + golem + ci check/pkgdown
     - [ ] gitlab + golem + ci check/pkgdown + app sur connect
-    - [ ] github + pkg + ci check/pkgdown
+    - [x] github + pkg + ci check/pkgdown
     - [ ] github + book + ci master/prod html sur pages
     - [ ] github + golem + ci check/pkgdown
     - [ ] github + golem + ci check/pkgdown + app sur connect
