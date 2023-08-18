@@ -34,3 +34,47 @@ name_licence: Bob
     - [ ] github + golem + ci check/pkgdown
     - [ ] github + golem + ci check/pkgdown + app sur connect
 - [ ] Un fichier de config pour les différentes variantes: gitlab/github + pkg/golem/book
+
+### ETQ leadev, j'aimerai des fonctions extra simplifiées pour commencer mes projets de package sur GitHub
+
+=> https://github.com/ThinkR-open/lozen/issues/64
+
+### Etape de la vignette _ab - Create a new project with GitHub)_ à réaliser
+
+🟢 - fonctionnel + automatisé
+🟣 - fonctionnel + manuel mais pas automatisable
+🟠 - fonctionnel + manuel mais automatisable
+🔴 - non fonctionnel
+🟡 - en cours
+⚪ - todo
+
+- Packages -> pas pertinent dans la vignette
+- 🟢  Define the name of the principal branch
+- 🟢 Connexion to GitHub
+- 🟠 Create a new project or use an existing project
+   - nécessite d'avoir crée le dossier en local (cf. fusen), ordre à changer pour automatiser 
+- 🟢   Manipulate your project and add everything needed
+   - 🟢 Define local installation and clone
+   - 🟢 Create R project skeleton
+      -  🟢  package
+         - -> `usethis::with_project(project_name, {usethis::use_r("start")})` pour le que CI de coverage passe 
+   - 🔴  Create weekly
+      - -> ancien ou nouveau board ? (2 fonctions de lozen specifiques, fonctionnelles), a specifier dans la config
+      - `system.file("doc", "ae-create-weekly-with-github-or-gitlab.Rmd", package = "lozen")` retourne `NULL`
+   - Manage a calendar (pas pertinent ici)
+   - 🟢 Add commit templates (message au dev à visibiliser)
+   - 🟢 Add issue templates
+   - 🟢 Add CI log check for Code coverage
+   - 🟢 Push to server
+   - 🟢 Start main and create a production branch 
+- 🔴 Protect branches -> fonction pour gitlab a faire en manuel sur github (message avec lien)
+- 🔴 No autoclose issue and coverage regex ->  fonction pour gitlab a faire en manuel sur github, coverage regex non pertinent pour github
+- 🟠  Create the board
+   - nouvelle version seulement (graphql)
+   - deux types de boards : orga ou user (ajouter un message d'erreur pertinent si node id pas trouvé)
+   - 🟢   creer le board
+   - 🟠   creer les colonnes -> a faire avec graphql
+- 🟠  Create the wiki pages -> faire le home à la main, à automatiser si possible
+-  🟠 Add some special issues in the board 
+    - 🟢 ajouter les issues au repo
+    - 🟠   lier les issues au projet -> (nécessite d'avoir créer le colonnes du projet)
